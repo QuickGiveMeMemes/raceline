@@ -77,7 +77,7 @@ if __name__ == "__main__":
     track = fit_track(spline_c, spline_l, spline_r, max_dist, config_data["track_fitting"], ccw, args.refine)
 
     if args.savefile:
-        track.save(args.track_destination)
+        track.save(args.savefile)
 
     if args.plot:
         plots = []

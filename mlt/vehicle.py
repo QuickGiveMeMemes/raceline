@@ -291,11 +291,6 @@ class Vehicle:
         # W6
         m_ya = ca.SX.sym("m_ya")
 
-        # f_xa, f_xb, delta = ca.vertsplit(u)
-        # v_3x, v_3y, _, _, _, omega_3z = ca.vertsplit(v_3)
-        # f_1z, f_2z = ca.vertsplit(f_z)
-        # f_11z, f_12z = ca.horzsplit(f_1z)
-        # f_21z, f_22z = ca.horzsplit(f_2z)
         v_3x = v_3[0]
 
         # Aerodynamic downforce (f_za)

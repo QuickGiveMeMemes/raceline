@@ -14,6 +14,7 @@ class Trajectory:
         v: list,
         t: np.ndarray,
         track_length: float,
+        grid_type="lg+2" # lg+2 or uniform
     ):
         """
         Constructs a track object, which produces the track state at any

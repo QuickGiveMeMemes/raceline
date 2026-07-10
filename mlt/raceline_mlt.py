@@ -321,7 +321,7 @@ if __name__ == "__main__":
 
     config = {
         # "track": "track_import/generated/cota_test.json",
-        "track": "foo_il.json",
+        "track": "foo.json",
         "vehicle_properties": "mlt/vehicle_properties/DallaraAV24.yaml",
     }
     r_config = {
@@ -343,7 +343,7 @@ if __name__ == "__main__":
     track = None
     # zandvoort 90 4
     # 120 fails to solve but almost converges
-    for n in [200]:
+    for n in [800]:
         print(f"{n} segments")
         mlt = MLTCollocation(config)
         mr = MeshRefinement(mlt, r_config)
